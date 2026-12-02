@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Intercept two kinds of signal in a fast arcade game.">
+  <title>Signal Foundry</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./station.css">
+  <script defer src="./station.js"></script>
+</head>
+<body>
+  <main class="cabinet">
+    <header class="dashboard">
+      <div><span>SCORE</span><strong id="score">000000</strong></div>
+      <div class="identity"><i></i> SIGNAL<span>FOUNDRY</span></div>
+      <div class="status"><div><span>WAVE</span><strong id="wave">01</strong></div>
+      <div><span>FUSES</span><strong id="lives">◆ ◆ ◆</strong></div></div>
+    </header>
+    <section class="field" aria-label="Signal interception field">
+      <canvas width="1060" height="500" id="field" aria-label="Four signal lanes"></canvas>
+      <div class="overlay" id="overlay">
+        <div class="panel">
+          <p class="eyebrow" id="eyebrow">RECEIVER ONLINE</p>
+          <h1 id="heading">Signal<br>Foundry</h1>
+          <p id="brief">Slide under a falling signal and match its shape before it crosses the receiver. Three misses blow the circuit.</p>
+          <button id="primary">Start shift <kbd>↵</kbd></button>
+        </div>
+      </div>
+    </section>
+    <footer>
+      <div><b>MOVE</b> <kbd>←</kbd> <kbd>→</kbd> or mouse <b class="second">FLIP</b> <kbd>SPACE</kbd> or click</div>
+      <div class="legend"><span class="cyan">◇ Flux</span><span class="gold">○ Pulse</span></div>
+      <div class="options"><button id="pause" aria-label="Pause or resume" title="Pause (P)">Ⅱ</button><button id="sound" aria-label="Toggle sound" aria-pressed="true">Sound on</button></div>
+    </footer>
+  </main>
+</body>
+</html>
